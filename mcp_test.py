@@ -32,6 +32,6 @@ def write_txt(filepath: str, content: str, mode: str = 'w'):
         return f"寫入成功: {filepath}"
     except Exception as e:
         return f"寫入失敗: {str(e)}"
-
+#main fuction
 if __name__ == '__main__':
     mcp.run(transport='stdio') 
